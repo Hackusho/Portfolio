@@ -28,6 +28,10 @@ The December 17 release report records:
 
 These are reported release checks recovered from project documentation, not tests rerun for this portfolio. Actual served service-worker checks were blocked in the original test environment. Remote CI, live translation, physical mobile-device playback, offline installation, screen-reader and intended-user acceptance are not yet verified.
 
+## Independent archive verification
+
+On December 19, 2026, the original v0.5-alpha source archive was recovered. In an isolated environment using Node.js 22.16.0, `node verify.mjs` and `node --check api/conversation.mjs` both passed. These verify static assets and JavaScript syntax only, not runtime accessibility, physical-device behavior, live translation, or the newer v0.7-alpha. The older prototype is unsuitable for public API deployment without additional security controls.
+
 ## Next evidence
 
 Recover the full release source into an access-controlled repository, confirm reproducible checks, test the target device, and publish a synthetic-data demonstration. Keep personal photos, backups, transcripts and credentials out of the public showcase. This application is not a substitute for emergency services or qualified medical interpretation.
