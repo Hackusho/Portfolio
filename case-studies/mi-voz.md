@@ -1,9 +1,35 @@
 # Mi Voz — Accessible bilingual communication
 
-**Status:** In development; source and release evidence not yet available through the public portfolio.
+**Status:** v0.7-alpha private integration candidate, documented December 17, 2026. Not medically validated or production ready. Public source and physical device acceptance are pending.
 
-An augmentative and alternative communication project designed to reduce interaction and reading requirements. The design emphasizes picture-first communication, large touch targets, bilingual phrase playback and offline-friendly access.
+## Problem and implementation
 
-**Next evidence:** source verification, accessibility testing, sanitized demo, and a documented release. No user health information or personal photos belong in the public portfolio.
+An augmentative and alternative communication application designed to reduce interaction and reading requirements. The Spanish-first interface uses picture-based selections, large touch targets, reusable bilingual phrases, speech output, caregiver-managed customization and accessible settings.
+
+```mermaid
+flowchart TD
+ A[Picture-first PWA] --> B[Bilingual phrase library]
+ B --> C[Device speech or packaged audio]
+ A --> D[Local preferences and caregiver content]
+ A --> E[Optional private translation API]
+ E --> F[Fixed reply library and explicit confirmation]
+ E --> G[Server-side request quota]
+ A --> H[Service worker and offline assets]
+```
+
+The alpha architecture uses browser-native HTML/CSS/JavaScript, a service worker, synthetic bilingual audio fallbacks, and an optional server-side translation adapter. AI suggestions are restricted to a fixed reply library and require deliberate confirmation; core communication boards remain available independently of the AI service.
+
+## Documented verification
+
+The December 17 release report records:
+- 12 Node tests passed (9 mocked API/quota tests, 3 service-worker logic tests).
+- Chromium DOM regression passed across four viewport sizes.
+- 102 of 102 packaged audio clips decoded with FFmpeg.
+
+These are reported release checks recovered from project documentation, not tests rerun for this portfolio. Actual served service-worker checks were blocked in the original test environment. Remote CI, live translation, physical mobile-device playback, offline installation, screen-reader and intended-user acceptance are not yet verified.
+
+## Next evidence
+
+Recover the full release source into an access-controlled repository, confirm reproducible checks, test the target device, and publish a synthetic-data demonstration. Keep personal photos, backups, transcripts and credentials out of the public showcase. This application is not a substitute for emergency services or qualified medical interpretation.
 
 [Portfolio](../README.md)
