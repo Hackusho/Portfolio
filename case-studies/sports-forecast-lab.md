@@ -1,6 +1,6 @@
 # Sports Forecast Lab — Applied forecasting and evaluation
 
-**Status:** v1.2.0-alpha.12 recovered into a private canonical repository, December 19, 2026. All eight original development commits preserved, ending at `d843791`. Public source release and latest-version verification remain pending.
+**Status:** v1.2.0-alpha.12 recovered into a private canonical repository, December 19, 2026. All eight original development commits preserved, ending at `d843791`. Public source release remains pending; the migrated version has passed cross-platform offline CI.
 
 ## Engineering approach
 
@@ -34,7 +34,7 @@ On December 19, 2026, an original v1.2.0-alpha.1 source archive was recovered an
 
 ## Source recovery and engineering continuity
 
-The original Git history was migrated intact to a private Primal Tree repository. The alpha.12 change includes 19 files, 1,249 inserted lines and 28 deleted lines, including autonomous research orchestration, simulated accounting and dashboard improvements. The migrated tree contains 23 test modules. A Windows/Linux offline verification workflow was added using pinned NumPy and Python 3.13; its results are pending at the time of this update. No live execution or wagering is included in the workflow.
+The original Git history was migrated intact to a private Primal Tree repository. The alpha.12 change includes 19 files, 1,249 inserted lines and 28 deleted lines, including autonomous research orchestration, simulated accounting and dashboard improvements. The migrated tree contains 23 test modules. A Windows/Linux offline verification workflow was added using pinned NumPy and Python 3.13; the first Windows/Linux run completed successfully on December 19, 2026. Subsequent CI is manual-only to conserve compute resources. No live execution or wagering is included in the workflow.
 
 ## Next evidence
 
