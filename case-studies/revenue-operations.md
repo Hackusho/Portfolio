@@ -1,6 +1,6 @@
 # Primal Tree — Revenue Operations Platform
 
-**Status:** Original application snapshot recovered, December 19, 2026. Private migration and runtime verification pending. No deployment or payment processing is claimed.
+**Status:** Original application snapshot recovered, December 19, 2026. Private migration verified; runtime verification pending. No deployment or payment processing is claimed.
 
 ## Problem and architecture
 
@@ -30,8 +30,12 @@ flowchart TD
 
 Both archives passed ZIP integrity verification and a preliminary credential-pattern scan. Selected source files were inspected. The 27-file platform snapshot has no dependency lockfile or automated tests; builds, live Supabase access, Stripe test payments and deployment were not verified. Proposed integrations for automated outreach and AI prospect discovery are not implemented.
 
+## Repository preservation
+
+The recovered platform and static predecessor are now present in a private Primal Tree repository. The remote tree contains 32 files, including the recovery notes and example configuration. No deployment or live payment test was performed.
+
 ## Next milestone
 
-Recover into a private canonical repository, establish reproducible local builds, test access controls and payment invariants using synthetic fixtures, and prepare a sanitized demonstration without customer data or real transactions. Cloud services and CI remain opt-in.
+Establish reproducible local builds, test access controls and payment invariants using synthetic fixtures, and prepare a sanitized demonstration without customer data or real transactions. Cloud services and CI remain opt-in.
 
 [Portfolio](../README.md)
