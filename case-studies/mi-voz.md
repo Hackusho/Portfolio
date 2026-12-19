@@ -1,6 +1,6 @@
 # Mi Voz — Accessible bilingual communication
 
-**Status:** v0.7-alpha private integration candidate, documented December 17, 2026. Not medically validated or production ready. Public source and physical device acceptance are pending.
+**Status:** v0.7-alpha private integration candidate, documented December 17, 2026. Not medically validated or production ready. The full original release archive has now been recovered; private repository migration and physical device acceptance are pending.
 
 ## Problem and implementation
 
@@ -32,8 +32,12 @@ These are reported release checks recovered from project documentation, not test
 
 On December 19, 2026, the original v0.5-alpha source archive was recovered. In an isolated environment using Node.js 22.16.0, `node verify.mjs` and `node --check api/conversation.mjs` both passed. These verify static assets and JavaScript syntax only, not runtime accessibility, physical-device behavior, live translation, or the newer v0.7-alpha. The older prototype is unsuitable for public API deployment without additional security controls.
 
+## Recovered alpha.7 verification
+
+On December 19, 2026, the complete original alpha.7 archive (127 files including 102 MP3 clips) was recovered from historical project files. Node.js 22.16.0 `npm test` passed 12/12 tests plus static and asset checks. The Chromium DOM/layout smoke suite passed across four viewports using mocked services. The served browser test was attempted but blocked by the environment at localhost navigation; actual service-worker activation and device acceptance remain unverified. No cloud compute, live API requests or deployment were used for these checks.
+
 ## Next evidence
 
-Recover the full release source into an access-controlled repository, confirm reproducible checks, test the target device, and publish a synthetic-data demonstration. Keep personal photos, backups, transcripts and credentials out of the public showcase. This application is not a substitute for emergency services or qualified medical interpretation.
+Migrate the recovered source into an access-controlled repository, test the target device, and publish a synthetic-data demonstration. Keep personal photos, backups, transcripts and credentials out of the public showcase. This application is not a substitute for emergency services or qualified medical interpretation.
 
 [Portfolio](../README.md)
