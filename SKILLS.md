@@ -3,7 +3,8 @@
 | Skill area | Public evidence | Interpretation |
 |---|---|---|
 | Multimodal ML | [VideoInWords](https://github.com/Hackusho/VideoInWords) | BLIP, Transformers, PyTorch, image preprocessing, frame inference |
-| Statistical ML | [deepCFB](https://github.com/Hackusho/deepCFB) | Historical research assets: ratings, Monte Carlo, feature extraction; contribution verification pending |
+| Software verification | [IEEE research case study](case-studies/metamorphic-testing.md) | Metamorphic relations, mutation testing, smart-contract validation; published team research |
+| Statistical ML | [Sports Forecast Lab](case-studies/sports-forecast-lab.md) | Documented local development and tests; source and benchmarks pending reproduction |
 | Full-stack development | [Pirate Nation](https://github.com/PrimalTree/pirateNation) | Next.js, TypeScript, Supabase, route groups, APIs |
 | Backend/API development | [CSCI_3700](https://github.com/Hackusho/CSCI_3700) | Flask REST API, academic team project |
 | Asynchronous systems | [Pirate Nation case study](https://github.com/PrimalTree/pirateNation/blob/main/docs/PORTFOLIO.md) | Worker scheduling, retry/backoff concepts, polling |
