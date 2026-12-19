@@ -7,8 +7,8 @@
 | [Metamorphic testing](case-studies/metamorphic-testing.md) | Software verification | Published IEEE SANER-C 2025 co-authored research |
 | [deepCFB](case-studies/deepcfb.md) | External forecasting reference | Upstream fork; not claimed as original work |
 | [CSCI_3700](https://github.com/Hackusho/CSCI_3700) | Flask API | Public academic team assignment |
-| [Mi Voz](case-studies/mi-voz.md) | Accessible communication | Private v0.7-alpha release documented; source location pending |
-| [Sports Forecast Lab](case-studies/sports-forecast-lab.md) | Forecasting and evaluation | Private v1.2-alpha.12 source and original Git history recovered; CI results pending |
+| [Mi Voz](case-studies/mi-voz.md) | Accessible communication | Original v0.7-alpha archive recovered and offline tests reproduced; private migration pending |
+| [Sports Forecast Lab](case-studies/sports-forecast-lab.md) | Forecasting and evaluation | Private v1.2-alpha.12 source and original Git history recovered; Windows/Linux CI passed |
 | [Midas Seed](case-studies/midas-seed.md) | Simulation-first financial research | Private source; project brief |
 | Nexus | Market intelligence research | Private historical source |
 | Aurum Orchard | Blockchain research | Private historical source |
