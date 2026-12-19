@@ -10,7 +10,7 @@ I build and research software systems that connect machine learning, data, and r
 |---|---|---|
 | VideoInWords | Multimodal AI and vision-language models | [Case study](case-studies/videoinwords.md) · [Source](https://github.com/Hackusho/VideoInWords) |
 | Pirate Nation / Purple Armada | Full-stack product engineering and asynchronous systems | [Case study](case-studies/pirate-nation.md) · [Source](https://github.com/PrimalTree/pirateNation) |
-| deepCFB | Statistical forecasting research | [Research review](case-studies/deepcfb.md) · [Source](https://github.com/Hackusho/deepCFB) |
+| Metamorphic testing | Published smart-contract validation research | [IEEE SANER-C 2025 — Metamorphic Testing](case-studies/metamorphic-testing.md) |
 | Mi Voz | Accessibility and augmentative communication | [Project brief](case-studies/mi-voz.md) |
 | Sports Forecast Lab | Multi-sport forecasting and evaluation | [Project brief](case-studies/sports-forecast-lab.md) |
 | Midas Seed | Simulation-first financial research | [Project brief](case-studies/midas-seed.md) |
