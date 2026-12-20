@@ -34,4 +34,8 @@ These results are the co-authored study's published findings, not newly reproduc
 
 **Contribution:** First-listed co-author. Specific individual implementation responsibilities are not asserted without further documentation.
 
+## Research source recovery (December 2026)
+
+A surviving local directory contains five Solidity files whose names and byte lengths match the [upstream GPL-3.0 EtherCrowdfunding repository](https://github.com/giobart/EtherCrowdfunding), alongside 17 JavaScript research test files with metamorphic-relation identifiers. The upstream default branch has four differently named test files. This supports identifying a candidate research artifact, but byte lengths alone do not establish identical content, authorship or completeness. A separate small Solidity testing prototype was also located. Source contents, execution, mutation results and permission to redistribute collaborative modifications remain unverified. The research implementation will be preserved separately from the upstream project and any public release will retain required attribution and licensing.
+
 [Back to portfolio](../README.md)
