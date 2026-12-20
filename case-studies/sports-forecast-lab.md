@@ -30,7 +30,7 @@ The terminal report documents a local run. These checks were not independently r
 
 ## Independent archive verification
 
-On December 19, 2026, an original v1.2.0-alpha.1 source archive was recovered and tested in an isolated Linux environment (Python 3.13.5, NumPy 2.3.5). The full unittest suite passed **146/146 tests in 6.291 seconds**. This is a reproduced baseline, not a verification of alpha.8 or later. An alpha.12 patch bundle was also recovered; its alternative upgrade patches require alpha.8, .9, .10 or .11 and do not apply directly to alpha.1. Latest checkout and source migration remain pending.
+On December 19, 2026, an original v1.2.0-alpha.1 source archive was recovered and tested in an isolated Linux environment (Python 3.13.5, NumPy 2.3.5). The full unittest suite passed **146/146 tests in 6.291 seconds**. This is a reproduced baseline, not a verification of alpha.8 or later. An alpha.12 patch bundle was also recovered; its alternative upgrade patches require alpha.8, .9, .10 or .11 and do not apply directly to alpha.1. The later local checkout and full history were subsequently migrated as described below.
 
 ## Source recovery and engineering continuity
 
@@ -38,6 +38,6 @@ The original Git history was migrated intact to a private Primal Tree repository
 
 ## Next evidence
 
-Rerun the latest verification suite, preserve sanitized test reports and publish a reproducible synthetic-data or licensed-data benchmark. Use chronological splits, baseline comparisons, calibration and leakage checks. Research and simulated evaluation only.
+Preserve the existing successful cross-platform verification evidence and publish a reproducible synthetic-data or licensed-data benchmark. Use chronological splits, baseline comparisons, calibration and leakage checks. Research and simulated evaluation only.
 
 [Portfolio](../README.md)
