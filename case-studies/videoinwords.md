@@ -17,4 +17,10 @@ flowchart LR
 
 **Next evidence:** reproducible environment, licensed sample data, seeded split, quantitative comparison, and a packaged inference demo. No independently reproduced model improvement is claimed.
 
+## Offline reproducibility addition (December 20, 2026)
+
+A new standard-library Python manifest utility validates synthetic JSONL annotations and partitions by exact image key using a seeded hash ordering. The synthetic demonstration has five annotation rows, four distinct image groups and a disjoint three-group train / one-group validation split. Seven unit tests passed locally on Python 3.13.5; the remote utility, fixture and test blob hashes matched the tested files. This is a new helper, not a reproduced model benchmark; integration into the original notebook and image-level near-duplicate checks remain pending.
+
+[Run the public demo](https://github.com/Hackusho/VideoInWords#run-the-lightweight-verification)
+
 [Portfolio](../README.md)
