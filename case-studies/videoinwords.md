@@ -24,3 +24,7 @@ A new standard-library Python manifest utility validates synthetic JSONL annotat
 [Run the public demo](https://github.com/Hackusho/VideoInWords#run-the-lightweight-verification)
 
 [Portfolio](../README.md)
+
+## Windows checkout verification — December 20, 2026
+
+User-provided Windows PowerShell 5.1 transcript records commit `67b2bc1`, all 7 manifest utility tests passing in 0.093 seconds and exit code 0. The file-exists message is expected in the no-overwrite test. This corroborates the offline helper on Windows, not model training or inference.
