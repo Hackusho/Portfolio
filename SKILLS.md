@@ -2,7 +2,7 @@
 
 | Skill area | Public evidence | Interpretation |
 |---|---|---|
-| Multimodal ML | [VideoInWords](https://github.com/Hackusho/VideoInWords) | BLIP, Transformers, PyTorch, image preprocessing, frame inference |
+| Multimodal ML | [VideoInWords](https://github.com/Hackusho/VideoInWords) | BLIP, Transformers, PyTorch, image preprocessing, frame inference; deterministic manifest helper with seven verified tests |
 | Software verification | [IEEE research case study](case-studies/metamorphic-testing.md) | Metamorphic relations, mutation testing, smart-contract validation; published team research |
 | Statistical ML | [Sports Forecast Lab](case-studies/sports-forecast-lab.md) | Original source and Git history recovered; offline Windows/Linux CI passed; independent predictive benchmarks remain separate |
 | Full-stack development | [Pirate Nation](https://github.com/PrimalTree/pirateNation) | Next.js, TypeScript, Supabase, route groups, APIs |
