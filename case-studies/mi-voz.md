@@ -40,6 +40,10 @@ On December 19, 2026, the complete original alpha.7 archive (127 files including
 
 On December 19, 2026, the recovered v0.7-alpha snapshot was committed to a private Primal Tree repository (`0606232f`). The remote tree contains 128 files, including all 102 MP3 assets. This is a recovered release snapshot, not the original development commit history. The remote workflow is manual-only, with browser checks opt-in; no GitHub Actions runs have been consumed for this project.
 
+## Additional offline verification — December 20, 2026
+
+A fresh test run against the curated alpha.7 recovery archive using Node.js 22.16.0 passed all 12 Node tests and static checks. No model calls, installation or physical-device testing were performed.
+
 ## Next evidence
 
 Test the target device, and publish a synthetic-data demonstration. Keep personal photos, backups, transcripts and credentials out of the public showcase. This application is not a substitute for emergency services or qualified medical interpretation.
