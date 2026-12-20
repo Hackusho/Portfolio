@@ -42,4 +42,8 @@ A surviving local directory contains five Solidity files whose names and byte le
 
 The recovered research archive was inspected on December 19, 2026. All five Solidity files match upstream Git blob SHA-1 identifiers exactly. The 17 research JavaScript files and one separate prototype test passed Node syntax checks (18/18); no EVM execution or mutation benchmark was performed. The snapshot has missing relation identifiers and test-oracle issues that require reconciliation with the published experimental version. A curated private recovery package preserves original source bytes, upstream licensing and dependency manifests; publication of collaborative code remains subject to permission and attribution.
 
+## Migration status (December 20, 2026)
+
+An empty private destination repository exists. Research source migration is pending authorization to store collaborative artifacts. The paper remains the public evidence; no new mutation results or individual authorship claims have been added.
+
 [Back to portfolio](../README.md)
