@@ -20,7 +20,7 @@
 | Fine-tuning Tool | ML engineering | Scope/source verification pending |
 | Unity Asset Generator | Game AI tooling | Scope/source verification pending |
 | AI Agent Harness | Agentic engineering | New independent offline bootstrap and task-validation prototype; 9 local tests passed; migration pending |
-| [HealthBytes](case-studies/healthbytes.md) | Mobile and full-stack software | Original source reviewed and curated; private migration pending |
+| [HealthBytes](case-studies/healthbytes.md) | Mobile and full-stack software | Original source reviewed, curated and migrated; functional verification pending |
 | Health and fitness tracking | Applied software | Concept / scope |
 | Gaming cabinet framework and tools | Game engineering | Concept / scope |
 
