@@ -44,6 +44,6 @@ The recovered research archive was inspected on December 19, 2026. All five Soli
 
 ## Migration status (December 20, 2026)
 
-An empty private destination repository exists. Research source migration is pending authorization to store collaborative artifacts. The paper remains the public evidence; no new mutation results or individual authorship claims have been added.
+The 33-file archival source snapshot is now present in the private personal research repository at commit `e8d43388`. Public redistribution remains subject to collaborator permissions and licensing. The paper remains the public evidence; no new mutation results or individual authorship claims have been added.
 
 [Back to portfolio](../README.md)
