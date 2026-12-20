@@ -8,7 +8,7 @@ A Python standard-library CLI initializes README, AGENTS and ROADMAP contracts w
 
 ## Evidence
 
-The remote source was inspected at commit `ac7e47c2`. It contains eight files, including nine unittest test methods covering initialization, preservation of existing files, task validation and CLI errors. Prior local verification recorded nine passing tests. No new cloud verification was performed, and no GitHub Actions runs exist for this repository.
+The remote source was inspected at commit `ac7e47c2`. It contains eight files, including nine unittest test methods covering initialization, preservation of existing files, task validation and CLI errors. Prior local verification recorded nine passing tests; a fresh isolated archive run on Python 3.13.5 on December 20, 2026 also passed 9/9. No new cloud verification was performed, and no GitHub Actions runs exist for this repository.
 
 ## Limits and next milestone
 
