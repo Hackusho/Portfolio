@@ -36,6 +36,10 @@ On December 19, 2026, an original v1.2.0-alpha.1 source archive was recovered an
 
 The original Git history was migrated intact to a private Primal Tree repository. The alpha.12 change includes 19 files, 1,249 inserted lines and 28 deleted lines, including autonomous research orchestration, simulated accounting and dashboard improvements. The migrated tree contains 23 test modules. A Windows/Linux offline verification workflow was added using pinned NumPy and Python 3.13; the first Windows/Linux run completed successfully on December 19, 2026. Subsequent CI is manual-only to conserve compute resources. No live execution or wagering is included in the workflow.
 
+## Additional archive verification — December 20, 2026
+
+A fresh isolated run of the original alpha.1 archive passed 146/146 unit tests with Python 3.13.5 and NumPy 2.3.5. This is not a rerun of the alpha.12 remote checkout; the latest migrated version retains its earlier cross-platform CI evidence.
+
 ## Next evidence
 
 Preserve the existing successful cross-platform verification evidence and publish a reproducible synthetic-data or licensed-data benchmark. Use chronological splits, baseline comparisons, calibration and leakage checks. Research and simulated evaluation only.
