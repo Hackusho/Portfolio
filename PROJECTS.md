@@ -3,7 +3,7 @@
 | Project | Discipline | Evidence status |
 |---|---|---|
 | [Primal Tree Revenue Operations](case-studies/revenue-operations.md) | Full-stack SaaS and business workflows | Original platform and static predecessor recovered; private migration verified |
-| [VideoInWords](https://github.com/Hackusho/VideoInWords) | Multimodal AI | Public research notebook |
+| [VideoInWords](https://github.com/Hackusho/VideoInWords) | Multimodal AI | Public research notebook and offline synthetic manifest demo; 7 tests passed |
 | [Pirate Nation](https://github.com/PrimalTree/pirateNation) | Full-stack, sports engagement | Public implementation; deployment unverified |
 | [Metamorphic testing](case-studies/metamorphic-testing.md) | Software verification | Published IEEE SANER-C 2025 co-authored research; candidate test artifacts migrated privately; upstream contract identity verified |
 | [deepCFB](case-studies/deepcfb.md) | External forecasting reference | Upstream fork; not claimed as original work |
