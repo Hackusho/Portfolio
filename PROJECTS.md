@@ -13,17 +13,18 @@
 | [Midas Seed](case-studies/midas-seed.md) | Simulation-first financial research | Private source; project brief |
 | Nexus | Market intelligence research | Private historical source |
 | Aurum Orchard | Blockchain research | Private historical source |
-| Survey Forge | Generative AI | Source and ownership verification pending |
-| Spec Forge | Requirements engineering | Source and ownership verification pending |
+| Survey Forge | Generative AI | Former employer context identified; no independent source or redistribution rights verified |
+| Spec Forge | Requirements engineering | Retired website concept; standalone source not recovered |
 | Knowledge Pipeline | Information retrieval | Source and ownership verification pending |
 | BlackOak Relay | Streaming infrastructure | Personal design recovered; ingestion feasibility unverified |
 | Fine-tuning Tool | ML engineering | Scope/source verification pending |
-| Unity Asset Generator | Game AI tooling | Scope/source verification pending |
-| AI Agent Harness | Agentic engineering | New independent offline bootstrap and task-validation prototype; 9 local tests passed; migration pending |
+| Unity Asset Generator | Game AI tooling | Proposed editor integration recovered; ownership and source unresolved |
+| [AI Agent Harness](case-studies/agent-harness.md) | Agentic engineering | New independent offline prototype migrated; 9 prior local tests passed |
 | [HealthBytes](case-studies/healthbytes.md) | Mobile and full-stack software | Original source reviewed, curated and migrated; functional verification pending |
+| Kyoodle | Educational STEAM and robotics | Personal product design recovered; implementation unverified |
 | Health and fitness tracking | Applied software | Concept / scope |
 | Gaming cabinet framework and tools | Game engineering | Concept / scope |
 
-Only public repositories with verified locations receive direct source links. Concepts are not represented as finished products. The operational project register is maintained separately.
+Only public repositories with verified locations receive direct source links. Concepts are not represented as finished products. See [historical concepts and recovery boundaries](PROJECT_CONCEPTS.md) for design-only projects and ownership limitations. The operational project register is maintained separately.
 
 [Back to portfolio](README.md)
