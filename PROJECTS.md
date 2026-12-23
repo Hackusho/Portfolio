@@ -11,8 +11,8 @@
 | [Mi Voz](case-studies/mi-voz.md) | Accessible communication | Original v0.7-alpha archive recovered, offline tests reproduced, private migration verified |
 | [Sports Forecast Lab](case-studies/sports-forecast-lab.md) | Forecasting and evaluation | Private v1.2-alpha.12 source and original Git history recovered; Windows/Linux CI passed |
 | [Midas Seed](case-studies/midas-seed.md) | Simulation-first financial research | Private source; project brief |
-| Nexus | Market intelligence research | Private historical source |
-| Aurum Orchard | Blockchain research | Private historical source |
+| [Nexus](case-studies/nexus.md) | Market intelligence research | Private historical prototype; offline containment tests passed |
+| [Aurum Orchard](case-studies/aurum-orchard.md) | Blockchain research | Private historical research; deployment provenance recovered, reconstruction review pending |
 | Survey Forge | Generative AI | Former employer context identified; no independent source or redistribution rights verified |
 | Spec Forge | Requirements engineering | Retired website concept; standalone source not recovered |
 | Knowledge Pipeline | Information retrieval | Source and ownership verification pending |
