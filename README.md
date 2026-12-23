@@ -17,6 +17,8 @@ I build and research software systems that connect machine learning, data, and r
 | Agent Harness | Local-first engineering tooling and validation | [Case study](case-studies/agent-harness.md) |
 | HealthBytes | Flutter and Django wellness prototypes | [Case study](case-studies/healthbytes.md) |
 | Midas Seed | Simulation-first financial research | [Project brief](case-studies/midas-seed.md) |
+| Nexus | Market intelligence and offline execution research | [Case study](case-studies/nexus.md) |
+| Aurum Orchard | Solidity and DeFi research | [Case study](case-studies/aurum-orchard.md) |
 
 ## Explore by interest
 
@@ -34,4 +36,4 @@ Reproducible experiments, maintainable architecture, security by design, accessi
 
 [Professional profile](https://github.com/Hackusho) · [Primal Tree engineering](https://github.com/PrimalTree)
 
-Last portfolio review: December 20, 2026.
+Last portfolio review: December 23, 2026.
